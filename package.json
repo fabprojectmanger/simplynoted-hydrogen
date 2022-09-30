@@ -8,8 +8,8 @@
     "node": ">=16.14.0"
   },
   "scripts": {
-    "dev": "shopify hydrogen dev",
-    "build": "shopify hydrogen build",
+    "dev": "node init && shopify hydrogen dev",
+    "build": "node init && shopify hydrogen build",
     "preview": "shopify hydrogen preview",
     "lint": "eslint --ext .js,.jsx,.ts,.tsx src",
     "lint-ts": "tsc --noEmit",
